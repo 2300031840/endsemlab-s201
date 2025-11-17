@@ -16,5 +16,5 @@ WORKDIR /app
 COPY --from=build /app/target/*.jar app.jar
 
 ENV JAVA_OPTS=""
-EXPOSE 8081
+EXPOSE 7075
 ENTRYPOINT ["sh","-c","java $JAVA_OPTS -jar app.jar"]
